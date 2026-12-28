@@ -1,0 +1,21 @@
+[package]
+name = "fs-object-phone-number"
+description = "FreeSynergy: the international phone number (E.164) as a value kind of the object contract, typed with the usual separators, byte-equal with the kernel checker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+keywords = ["phone", "e164", "number"]
+categories = ["parser-implementations"]
+
+[dependencies]
+phonenumber = "=0.3.10"
+oxilangtag = "=0.1.6"
+# The object contract: the kind implements `Kind`, the contract makes the object. The only FreeSynergy crate a value kind needs.
+fs-object = { version = "0.9.0", registry = "freesynergy" }
+
+[dev-dependencies]
+toml = { version = "1", default-features = false, features = ["parse", "serde"] }
