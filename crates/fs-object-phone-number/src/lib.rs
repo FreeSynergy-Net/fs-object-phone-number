@@ -11,6 +11,7 @@
 //! by the caller. No bare value exists outside the contract: `parse` is crate-private.
 
 mod kind;
+mod link;
 mod phone;
 mod problem;
 
