@@ -1,6 +1,6 @@
 //! Rows of the display form and the `tel:` link (RFC 3966): both come from the checked value, so a refused text has none.
 
-use fs_core_objects::{Object, ObjectId};
+use fs_object::{Object, ObjectId};
 use fs_object_phone_number::Phone;
 
 fn id() -> ObjectId {

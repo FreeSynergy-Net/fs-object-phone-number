@@ -1,3 +1,0 @@
-# CI patch by sha (tool step for a branch; NEVER on a landing head).
-[patch.freesynergy]
-fs-core-objects = { git = "https://github.com/FreeSynergy-Net/fs-core-objects", rev = "e437c07c64dc9cb1fed9814031f8b16ab648341d" }
