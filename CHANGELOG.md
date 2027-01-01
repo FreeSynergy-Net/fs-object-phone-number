@@ -2,7 +2,7 @@
 
 Version = tag.
 
-## Unreleased
+## 0.1.0
 
 - Added (AI-written, Claude Sonnet 5.5): the value kind `Phone` of the object contract (`fs-object` 0.9.0): the check of the E.164 phone number, the value type `PhoneNumber` (plain `+<digits>` and the typed text) and the refusal `PhoneProblem`; `complete_in(typed, locale)` completes a local number with the region of a language tag text given by the caller and returns the E.164 text (the caller makes the object from it). Declared: marking `Sensitive`, sight owner only, AI ceiling none; the golden declaration row pins it.
 - The shared accept and refuse cases are kept as data (`tests/data/cases.toml`, the file `phone` of the kernel's `check-cases`), so the crate has no kernel dependency.
